@@ -1,17 +1,19 @@
 spring:
   application:
     name: leveling
-  profile:
+  profiles:
     active: dev
 
-spring:
+---
+spring:    
   config:
     activate:
       on-profile: dev
+  datasource:
+    url: jdbc:postgresql://localhost:5433/levelingdb
+    username: postgres
+    password: postgres
 
-  server:
-    port: 8081
 
-  spring:
-    datasource:
-      url: jdbc:postgresql://localhost:5432/levelingdb
+server:
+  port: 8081
