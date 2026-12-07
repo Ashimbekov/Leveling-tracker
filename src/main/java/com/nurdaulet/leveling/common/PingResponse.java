@@ -1,4 +1,4 @@
-package com.nurdaulet.leveling.Controller;
+package com.nurdaulet.leveling.common;
 
 import java.time.LocalDateTime;
 

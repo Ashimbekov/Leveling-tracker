@@ -1,9 +1,7 @@
-package com.nurdaulet.leveling.Controller;
+package com.nurdaulet.leveling.common;
 
-import java.sql.Time;
 import java.time.LocalDateTime;
 
-import javax.xml.crypto.Data;
 
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RestController;
